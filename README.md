@@ -49,7 +49,7 @@ SDE Intern at Tripfactory (Jan–Jun 2026) · B.Tech, Nirma University (2026) ·
 | [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | ⭐ 1.3k | [feat: report turns in agentic benchmark score](https://github.com/JayPokale/Chisle/pull/35) | 2026-10-04 |
 | [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | ⭐ 1.3k | [feat: add 2026-10-01 rerun benchmark chart](https://github.com/JayPokale/Chisle/pull/34) | 2026-10-03 |
 | [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | ⭐ 1.3k | [feat: break replay savings down by tool](https://github.com/JayPokale/Chisle/pull/30) | 2026-10-03 |
-| [SINTEF/Muscade.jl](https://github.com/SINTEF/Muscade.jl) | ⭐ 13 | [docs: move Diagnostic under User manual](https://github.com/SINTEF/Muscade.jl/pull/112) | 2026-10-02 |
+| [SINTEF/Muscade.jl](https://github.com/SINTEF/Muscade.jl) | ⭐ 14 | [docs: move Diagnostic under User manual](https://github.com/SINTEF/Muscade.jl/pull/112) | 2026-10-02 |
 <!--OSS-END-->
 
 **What I shipped**
