@@ -1,4 +1,3 @@
-
 name: Update OSS contributions
 
 on:
@@ -46,12 +45,13 @@ jobs:
               ).stdout
 
           # Fetch merged PRs authored by the user
+          # (gh search prs has no mergedAt field; closedAt = merge time for merged PRs)
           prs = json.loads(gh(
               "search", "prs",
               "--author", USER,
               "--merged",
               "--limit", "100",
-              "--json", "repository,title,url,mergedAt"
+              "--json", "repository,title,url,closedAt"
           ))
 
           # Exclude repositories owned by the user
@@ -78,67 +78,42 @@ jobs:
                   except Exception as e:
                       print(f"Could not fetch stars for {repo}: {e}")
                       _stars[repo] = None
-
               return _stars[repo]
 
-          # Keep the latest merged PR for each repository
-          latest_by_repo = {}
-
-          for p in prs:
-              repo = p["repository"]["nameWithOwner"]
-
-              if (
-                  repo not in latest_by_repo
-                  or p["mergedAt"] > latest_by_repo[repo]["mergedAt"]
-              ):
-                  latest_by_repo[repo] = p
-
-          # Sort repositories by stars in ascending order.
-          # Repositories with unavailable star counts go last.
-          prs = list(latest_by_repo.values())
-
+          # Sort: newest first, then (stable) by stars descending.
+          # Repos with unknown star count go last.
+          prs.sort(key=lambda p: p["closedAt"], reverse=True)
           prs.sort(
-              key=lambda p: (
-                  stars(p["repository"]["nameWithOwner"]) is None,
-                  -(stars(p["repository"]["nameWithOwner"]) or 0)
-              )
+              key=lambda p: -(stars(p["repository"]["nameWithOwner"]) or -1)
           )
 
-          # Select the 7 repositories with the fewest stars
+          # Keep only the top 7 PRs
           prs = prs[:LIMIT]
 
           def fmt(n):
               if n is None:
                   return "—"
-
               if n >= 1000:
                   return f"⭐ {n / 1000:.1f}k".replace(".0k", "k")
-
               return f"⭐ {n}"
 
-          # Generate Markdown table
+          # Generate Markdown table (no date column)
           rows = []
-
           for p in prs:
               repo = p["repository"]["nameWithOwner"]
               title = p["title"].replace("|", "\\|")
-              star_count = stars(repo)
-
               rows.append(
                   f"| [{repo}](https://github.com/{repo}) "
-                  f"| {fmt(star_count)} "
-                  f"| [{title}]({p['url']}) "
-                  f"| {p['mergedAt'][:10]} |"
+                  f"| {fmt(stars(repo))} "
+                  f"| [{title}]({p['url']}) |"
               )
 
           if not rows:
-              rows = [
-                  "| *First merged PRs show up here* | | | |"
-              ]
+              rows = ["| *First merged PRs show up here* | | |"]
 
           table = (
-              "| Project | Stars | Contribution | Merged |\n"
-              "|---|---|---|---|\n"
+              "| Project | Stars | Contribution |\n"
+              "|---|---|---|\n"
               + "\n".join(rows)
           )
 
