@@ -8,7 +8,7 @@
 <br/>
 SDE Intern at Tripfactory (Jan–Jun 2026) · B.Tech, Nirma University (2026) · **Open to SDE / Backend roles**
 
-[![Resume](https://img.shields.io/badge/Resume-A371F7?style=for-the-badge&logo=readme&logoColor=white)](https://drive.google.com/file/d/1X6a3GrW0msuaGeXWnRzJYGP63gS4Ipae/view)
+[![Resume](https://img.shields.io/badge/Resume-A371F7?style=for-the-badge&logo=readme&logoColor=white)](https://drive.google.com/file/d/1gYRICeWxKbkaIbkVLbNaO9KeuWDrgn3-/view)
 [![Portfolio](https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.anshlakhera.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansh-lakhera/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshlakhera048@gmail.com)
