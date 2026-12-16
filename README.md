@@ -44,8 +44,8 @@ SDE Intern at Tripfactory (Jan–Jun 2026) · B.Tech, Nirma University (2026) ·
 <!--OSS-START-->
 | Project | Stars | Contribution |
 |---|---|---|
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ⭐ 48.3k | [feat: support HTTPS domains and nginx reverse proxy for the web console](https://github.com/zhayujie/CowAgent/pull/3774) |
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ⭐ 48.3k | [feat: add DeepSeek Search and Fetch API support](https://github.com/zhayujie/CowAgent/pull/3776) |
+| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ⭐ 48.4k | [feat: support HTTPS domains and nginx reverse proxy for the web console](https://github.com/zhayujie/CowAgent/pull/3774) |
+| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ⭐ 48.4k | [feat: add DeepSeek Search and Fetch API support](https://github.com/zhayujie/CowAgent/pull/3776) |
 | [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | ⭐ 1.4k | [feat: report turns in agentic benchmark score](https://github.com/JayPokale/Chisle/pull/35) |
 | [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | ⭐ 1.4k | [feat: add 2026-10-01 rerun benchmark chart](https://github.com/JayPokale/Chisle/pull/34) |
 | [JayPokale/Chisle](https://github.com/JayPokale/Chisle) | ⭐ 1.4k | [feat: break replay savings down by tool](https://github.com/JayPokale/Chisle/pull/30) |
